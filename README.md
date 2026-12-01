@@ -88,3 +88,7 @@ python grid_compare.py week1.xyz week2.xyz week3.xyz --ascii-map 10 --profile-y 
 recover a known 12 / -8 / 5 mm shift to within 1.5 mm, find the three planes, and drop surfaces that
 only one cloud has. The TBC macro's BestFitScans.py carries a copy of this fit, so run these tests
 after changing either copy: `python -m pytest` (needs pytest).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
